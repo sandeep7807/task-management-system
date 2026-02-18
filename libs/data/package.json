@@ -1,0 +1,6 @@
+{
+    "name": "@task-mgmt/data",
+    "version": "0.0.1",
+    "main": "./src/index.ts",
+    "types": "./src/index.ts"
+}

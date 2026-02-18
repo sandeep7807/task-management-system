@@ -1,0 +1,29 @@
+{
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": [
+        "<rootDir>/apps",
+        "<rootDir>/libs"
+    ],
+    "testMatch": [
+        "**/*.spec.ts"
+    ],
+    "moduleNameMapper": {
+        "^@task-mgmt/data$": "<rootDir>/libs/data/src/index.ts",
+        "^@task-mgmt/auth$": "<rootDir>/libs/auth/src/index.ts"
+    },
+    "collectCoverageFrom": [
+        "apps/**/*.ts",
+        "libs/**/*.ts",
+        "!**/*.spec.ts",
+        "!**/*.module.ts",
+        "!**/main.ts",
+        "!**/index.ts"
+    ],
+    "coverageDirectory": "./coverage",
+    "coverageReporters": [
+        "text",
+        "lcov",
+        "html"
+    ]
+}
